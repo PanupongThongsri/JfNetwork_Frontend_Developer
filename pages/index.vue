@@ -9,16 +9,17 @@
       <h2 class="mb-4">Code Reading</h2>
       <div>a. What will be logged to the console, and why?</div>
       <div>
-        result : 1,0 เพราะ this.count ถูกตั้งค่าเริ่มต้นไว้ที่ 0 
-        เมื่อเริ่มรัน Page เสร็จ mounted จะทำงาน ซึ่งมีการเรียก this.count++
-        หมายความว่าจะเริ่มบวกทีละหนึ่ง ใน watch เมื่อ this.count มีการเปลี่ยนแปลงค่าเริ่มทำงาน
-        ทำให้ console.log(newVal, oldVal) ออกมาเป็นค่า 1,0
+        result : 1,0 เพราะ this.count ถูกตั้งค่าเริ่มต้นไว้ที่ 0 เมื่อเริ่มรัน
+        Page เสร็จ mounted จะทำงาน ซึ่งมีการเรียก this.count++
+        หมายความว่าจะเริ่มบวกทีละหนึ่ง ใน watch เมื่อ this.count
+        มีการเปลี่ยนแปลงค่าเริ่มทำงาน ทำให้ console.log(newVal, oldVal)
+        ออกมาเป็นค่า 1,0
       </div>
-      <div>b. When will doubled be re-computed?</div>
+      <div class="mt-2">b. When will doubled be re-computed?</div>
       <div>
-        result : doubled จะทำงานตอนที่ this.count มีการเปลี่ยนแปลงค่า ยกตัวอย่างเช่น
-        ตอนเริ่มรัน Page ถ้าเรา console.log(doubled) ออกมาค่ามันจะเท่ากับ 2
-        เพราะเราได้ทำการ return ค่า this.count * 2 ออกมา
+        result : doubled จะทำงานตอนที่ this.count มีการเปลี่ยนแปลงค่า
+        ยกตัวอย่างเช่น ตอนเริ่มรัน Page ถ้าเรา console.log(doubled)
+        ออกมาค่ามันจะเท่ากับ 2 เพราะเราได้ทำการ return ค่า this.count * 2 ออกมา
       </div>
 
       <h2 class="my-4">Debugging</h2>
@@ -30,7 +31,9 @@
         แล้วไม่ได้ส่งค่า title มา จะทำให้เกิด undefined ทำให้ค่า title ที่
         component error ได้
       </div>
-      <div>b. If there is any bug, how would you fix it to make it safe?</div>
+      <div class="mt-2">
+        b. If there is any bug, how would you fix it to make it safe?
+      </div>
       <div>
         result : กำหนดค่าเริ่มต้นให้กับ title title: { type: String, default:
         ''} ถ้ากำหนดแบบนี้ เมื่อ page ไม่ได้ส่งค่า title มา จะทำให้ค่า title
@@ -51,7 +54,7 @@
           <h2 class="mb-4">1. Implement a groupBy function.</h2>
 
           <v-row class="mb-4" align="center">
-            <v-col cols="8" sm="6">
+            <v-col cols="12" sm="6">
               <v-select
                 v-model="selectedType"
                 :items="availableTypes"
@@ -62,7 +65,7 @@
               ></v-select>
             </v-col>
 
-            <v-col cols="4" sm="6">
+            <v-col cols="12" sm="6">
               <v-btn
                 color="error"
                 outlined
@@ -195,7 +198,7 @@
             3. Create a /users page and a userList.vue component with these
             following
           </h2>
-          <div style="justify-self: center">
+          <div class="text-center">
             <v-btn
               @click="toUser()"
               depressed
