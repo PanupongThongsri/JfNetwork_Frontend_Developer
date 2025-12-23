@@ -9,16 +9,16 @@
       <h2 class="mb-4">Code Reading</h2>
       <div>a. What will be logged to the console, and why?</div>
       <div>
-        result : 1,0 เพราะ count ถูกตั้งค่าเริ่มต้นไว้ที่ 0 ,
-        เมื่อเริ่มรันหน้าเสร็จ mount จะทำงาน ซึ่งมีการเรียน this.count++
-        หมายความว่าจะเริ่มทีละหนึ่ง ใน watch เมื่อ count มีการเปลี่ยนค่าจะทำงาน
+        result : 1,0 เพราะ this.count ถูกตั้งค่าเริ่มต้นไว้ที่ 0 
+        เมื่อเริ่มรัน Page เสร็จ mounted จะทำงาน ซึ่งมีการเรียก this.count++
+        หมายความว่าจะเริ่มบวกทีละหนึ่ง ใน watch เมื่อ this.count มีการเปลี่ยนแปลงค่าเริ่มทำงาน
         ทำให้ console.log(newVal, oldVal) ออกมาเป็นค่า 1,0
       </div>
       <div>b. When will doubled be re-computed?</div>
       <div>
-        result : doubled จะทำงานตอนที่ count มีการเปลี่ยนค่า ยกตัวอย่างเช่น
-        ตอนเริ่มรันหน้าถ้าเรา console.log(doubled) ออกมาค่ามันจะเท่ากับ 2
-        เพราะเราได้ทำการ return ค่า count * 2 ออกมา
+        result : doubled จะทำงานตอนที่ this.count มีการเปลี่ยนแปลงค่า ยกตัวอย่างเช่น
+        ตอนเริ่มรัน Page ถ้าเรา console.log(doubled) ออกมาค่ามันจะเท่ากับ 2
+        เพราะเราได้ทำการ return ค่า this.count * 2 ออกมา
       </div>
 
       <h2 class="my-4">Debugging</h2>
